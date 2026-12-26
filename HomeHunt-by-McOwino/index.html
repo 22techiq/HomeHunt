@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HomeHunt by McOwino | Find a place to call home</title>
+  <meta name="description" content="Discover verified rental homes and properties for sale across Kenya with HomeHunt by McOwino.">
+  <meta name="keywords" content="Kenya houses for rent, houses for sale, apartments, property listings, HomeHunt">
+  <meta name="author" content="McOwino">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#101c2c">
+  <link rel="canonical" href="https://YOUR-DOMAIN.example/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="HomeHunt by McOwino">
+  <meta property="og:description" content="Find a place to call home. Explore rentals and property for sale across Kenya.">
+  <meta property="og:url" content="https://YOUR-DOMAIN.example/">
+  <meta property="og:image" content="https://YOUR-DOMAIN.example/assets/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="HomeHunt by McOwino">
+  <meta name="twitter:description" content="Find a place to call home across Kenya.">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="HomeHunt home"><span class="brand-mark">H</span><span>HomeHunt<span class="brand-sub"> by McOwino</span></span></a>
+    <nav class="desktop-nav"><a href="#explore">Explore</a><a href="#how">How it works</a><a href="#list-property">List a property</a></nav>
+    <div class="nav-actions"><button class="btn btn-ghost" id="loginOpen">Log in</button><button class="btn btn-primary" id="signupOpen">Get started <span>↗</span></button><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> YOUR NEXT CHAPTER STARTS HERE</div>
+        <h1>Find a place<br>to <em>call home.</em></h1>
+        <p>Discover homes to rent and properties to buy across Kenya — with less searching and more certainty.</p>
+        <div class="search-panel" id="explore">
+          <div class="search-tabs"><button class="active" data-mode="rent">For rent</button><button data-mode="sale">For sale</button></div>
+          <div class="search-fields">
+            <label class="search-field"><span>LOCATION</span><input id="locationFilter" placeholder="Town, estate or county"></label>
+            <label class="search-field"><span>PROPERTY TYPE</span><select id="typeFilter"><option value="">Any type</option><option>Apartment</option><option>House</option><option>Bedsitter</option><option>Studio</option><option>Maisonette</option><option>Commercial</option><option>Land</option></select></label>
+            <label class="search-field"><span>MAX PRICE (KSh)</span><input id="priceFilter" type="number" min="0" placeholder="Any budget"></label>
+            <button class="btn btn-primary search-btn" id="searchBtn">Search homes <span>→</span></button>
+          </div>
+        </div>
+        <div class="hero-trust"><span>✓ Rental homes</span><span>✓ Homes for sale</span><span>✓ Local listings</span></div>
+      </div>
+      <div class="hero-note"><strong>HOME, FOUND.</strong><span>Thoughtful property discovery for Kenya.</span></div>
+    </section>
+
+    <section class="section listing-section">
+      <div class="section-heading"><div><div class="eyebrow dark-eyebrow">CURATED FOR YOUR SEARCH</div><h2>Explore properties</h2><p>Browse available homes and find the one that feels right.</p></div><div class="listing-controls"><span id="resultCount">Loading listings…</span><button class="btn btn-light" id="clearFilters">Clear filters</button></div></div>
+      <div class="chips"><button class="chip active" data-chip="">All properties</button><button class="chip" data-chip="Apartment">Apartments</button><button class="chip" data-chip="House">Houses</button><button class="chip" data-chip="Bedsitter">Bedsitters</button><button class="chip" data-chip="Land">Land</button></div>
+      <div class="property-grid" id="propertyGrid"><div class="empty-state">Loading properties…</div></div>
+      <div class="center-actions"><button class="btn btn-light" id="loadMore" hidden>Load more properties</button></div>
+    </section>
+
+    <section class="feature-band" id="how"><div class="feature-copy"><div class="eyebrow">A BETTER WAY TO FIND HOME</div><h2>Search smarter.<br><em>Move with confidence.</em></h2><p>HomeHunt brings property seekers and property professionals together in one straightforward marketplace.</p><a class="text-link" href="#explore">Start exploring <span>→</span></a></div><div class="feature-points"><article><span class="feature-icon">⌕</span><div><h3>Search that makes sense</h3><p>Filter by location, property type and budget to narrow your options.</p></div></article><article><span class="feature-icon">◇</span><div><h3>Save your shortlist</h3><p>Keep interesting properties together while you compare your options.</p></div></article><article><span class="feature-icon">◷</span><div><h3>Connect directly</h3><p>Send an enquiry to the listing contact and arrange a viewing.</p></div></article></div></section>
+
+    <section class="owner-cta" id="list-property"><div><div class="eyebrow dark-eyebrow">FOR LANDLORDS & AGENTS</div><h2>Your property deserves<br>to be <em>discovered.</em></h2><p>Reach people actively searching for a place to rent or buy. Create an account and publish your listing.</p><button class="btn btn-primary" id="listPropertyBtn">List your property <span>→</span></button></div><div class="owner-stat"><div class="stat-symbol">⌂</div><strong>One marketplace.</strong><span>Rentals, homes for sale and property professionals.</span></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="/"><span class="brand-mark">H</span><span>HomeHunt<span class="brand-sub"> by McOwino</span></span></a><span>© <span id="year"></span> HomeHunt by McOwino. All rights reserved.</span><span>Find a place to call home.</span></footer>
+
+  <div class="modal-backdrop" id="authModal" aria-hidden="true"><div class="modal"><button class="modal-close" data-close aria-label="Close">×</button><div class="eyebrow dark-eyebrow">WELCOME TO HOMEHUNT</div><h2 id="authTitle">Create your account</h2><p id="authIntro">Join HomeHunt to save properties and connect with listing owners.</p><form id="authForm"><div id="nameWrap"><label>Full name<input name="name" autocomplete="name" required></label></div><label>Email address<input name="email" type="email" autocomplete="email" required></label><label>Phone number<input name="phone" type="tel" placeholder="+254…" required></label><label>Password<input name="password" type="password" minlength="12" autocomplete="new-password" required></label><div id="roleWrap"><label>Account type<select name="role"><option value="seeker">House hunter</option><option value="agent">Landlord / property agent</option></select></label></div><button class="btn btn-primary btn-full" id="authSubmit">Create account</button></form><div class="modal-switch" id="authSwitch">Already registered? <button id="switchAuth">Log in</button></div><div class="modal-switch"><button type="button" id="forgotOpen">Forgot password?</button> <span>·</span> <button type="button" id="resendVerify">Resend verification email</button></div><div class="notice" id="authNotice" role="status"></div></div></div>
+
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true"><div class="modal detail-modal"><button class="modal-close" data-close aria-label="Close">×</button><div id="detailContent"></div></div></div>
+  <div class="modal-backdrop" id="createModal" aria-hidden="true"><div class="modal wide-modal"><button class="modal-close" data-close aria-label="Close">×</button><div class="eyebrow dark-eyebrow">REACH YOUR NEXT TENANT OR BUYER</div><h2>Publish a property</h2><p>Complete the details below. New listings are reviewed before public display.</p><form id="propertyForm" class="form-grid"><label>Listing title<input name="title" required maxlength="100" placeholder="e.g. Modern 2-bedroom apartment"></label><label>Listing type<select name="listingType"><option value="rent">For rent</option><option value="sale">For sale</option></select></label><label>Property category<select name="propertyType"><option>Apartment</option><option>House</option><option>Bedsitter</option><option>Studio</option><option>Maisonette</option><option>Commercial</option><option>Land</option></select></label><label>County<input name="county" required placeholder="e.g. Nairobi"></label><label>Town / estate<input name="location" required placeholder="e.g. Kilimani"></label><label>Price (KSh)<input name="price" type="number" min="1" required></label><label>Bedrooms<input name="bedrooms" type="number" min="0" value="1"></label><label>Bathrooms<input name="bathrooms" type="number" min="0" value="1"></label><label class="full-span">Image URL<input name="imageUrl" type="url" placeholder="https://… (optional; use an image you own or may publish)"></label><label class="full-span">Description<textarea name="description" rows="4" required maxlength="2000" placeholder="Describe the property, amenities and nearby landmarks…"></textarea></label><label class="full-span">Contact phone<input name="contactPhone" required placeholder="+254…"></label><button class="btn btn-primary btn-full full-span" type="submit">Submit listing for review →</button></form><div class="notice" id="propertyNotice" role="status"></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js" defer></script>
+</body></html>
