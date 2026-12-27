@@ -1,0 +1,14 @@
+{
+  "name": "homehunt-by-mcowino",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Kenya property marketplace powered by Vercel, Neon PostgreSQL and Resend",
+  "engines": { "node": ">=20.x" },
+  "dependencies": {
+    "csv-parse": "^5.6.0",
+    "pg": "^8.13.1"
+  },
+  "scripts": {
+    "import:sheets": "node migration/import-sheets.js"
+  }
+}
